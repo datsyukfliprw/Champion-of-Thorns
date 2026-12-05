@@ -1,19 +1,20 @@
 # Tia Jones author website
 
-Static GitHub Pages site for https://tiajonesbooks.com. Main branch, repository root.
+The official site for *Champion of Thorns* is served by GitHub Pages from the root of `main` at [tiajonesbooks.com](https://tiajonesbooks.com/).
 
 ## Preview
-Run `python3 -m http.server 8000` in this directory. Open http://localhost:8000.
-No package installation or build step is required. The site works without JavaScript.
 
-## Assets
-- `assets/enchanted-oak.webp`: generated woodland hero, optimized WebP.
-- `assets/thorn-blossoms.webp`: generated transparent botanical ornament.
-- `assets/writers-window.webp`: generated decorative writing-desk scene, not a photograph of Tia or her workspace.
-- `assets/flower.svg`, `assets/favicon.svg`: original seven-petal vector motif.
-- `assets/paper.svg`: lightweight procedural paper texture.
-- `assets/site.css`: shared responsive styling.
+Run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and open [the local site](http://127.0.0.1:8000/). The pages use static HTML, CSS, locally hosted fonts, and a small script for the field guide.
 
-The final cover was not used or modified. Cover placeholder is styled HTML. Existing prepublication description and tentative date are retained; review destinations remain pending until actual book URLs are verified. Newsletter signup is intentionally not displayed until an actual hosted signup form is available, so visitors cannot submit email addresses into a nonfunctional form.
+## Site content
 
-Generated raster imagery was created with the built-in image generation tool for this authorized redesign. No third-party stock imagery or external fonts are required. Full generation prompts are recorded in `ASSET-PROMPTS.md`.
+- `index.html` contains the interactive claiming mark, temporary cover, book and publication details, Averen field guide, and author profile.
+- `reviews/index.html` serves the reader room at the existing `/reviews/` address. Add a book-specific review link when its listing can be verified.
+- `assets/claiming-mark-bookmarks.pdf` is a US Letter sheet with two 2 × 6 inch bookmarks. The two WebP previews come from the print file.
+- `assets/tressa-wrist.webp` and its smaller version show the resting mark. The seven-point artwork in `assets/claiming-light.svg` aligns with the ink in both crops.
+- `assets/field-guide.js` adds keyboard-operable tabs and entry-specific links. The HTML also exposes each entry as a standalone section.
+- `assets/fonts/` contains Cormorant Garamond and DM Sans with their open font licenses.
+
+The claiming mark and the two manuscript quotations follow the author-supplied chapter four description. The synopsis follows Tia’s corrected description. The publication date is tentative, and the ISBN comes from her November update. [Author’s publication notes](https://www.goodreads.com/topic/show/24884495-new-book-champion-of-thorns-by-tia-jones)
+
+Image briefs are recorded in [ASSET-PROMPTS.md](ASSET-PROMPTS.md).

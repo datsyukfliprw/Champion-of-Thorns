@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" rx="16" fill="#102018"/><g fill="#eee4cd"><ellipse cx="40" cy="24" rx="7" ry="17"/><ellipse cx="40" cy="24" rx="7" ry="17" transform="rotate(51.4286 40 40)"/><ellipse cx="40" cy="24" rx="7" ry="17" transform="rotate(102.8571 40 40)"/><ellipse cx="40" cy="24" rx="7" ry="17" transform="rotate(154.2857 40 40)"/><ellipse cx="40" cy="24" rx="7" ry="17" transform="rotate(205.7143 40 40)"/><ellipse cx="40" cy="24" rx="7" ry="17" transform="rotate(257.1429 40 40)"/><ellipse cx="40" cy="24" rx="7" ry="17" transform="rotate(308.5714 40 40)"/></g><circle cx="40" cy="40" r="6" fill="#b79b58"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <rect width="40" height="40" rx="8" fill="#10241c"/>
+  <g fill="none" stroke="#dfc391" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M7 34c7-7 10-14 16-19l10-11M13 27c-5-.8-7.4-3.5-9-8 4.8 1.2 7.6 3.7 9 8Zm5-6c0-5-2.4-9-5.5-11.4C12.3 14.7 14 18.1 18 21Zm5-6c5.3.2 9.3-2 12.4-6-6 .4-9.1 2.8-12.4 6Zm-8 10.4c6.3.5 10.4-1.5 13.7-5.1-6-.2-10 1.4-13.7 5.1Z"/>
+  </g>
+</svg>

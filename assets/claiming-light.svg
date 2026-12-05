@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 607.823">
+  <defs>
+    <!-- This mask follows the ink on the wrist plate so the light passes under it. -->
+    <mask id="beneath-ink" maskUnits="userSpaceOnUse" x="744" y="265" width="131" height="110">
+      <rect x="744" y="265" width="131" height="110" fill="white"/>
+      <g fill="none" stroke="black" stroke-linecap="round">
+        <path stroke-width="4" d="M744 293Q765 293 777 305Q797 317 813 316Q838 310 849 316T875 327"/>
+        <path stroke-width="2" d="M770 301Q770 289 767 284M794 313Q811 315 823 308M801 315Q806 325 816 331M827 315Q838 314 845 324M846 314Q854 307 865 305"/>
+      </g>
+    </mask>
+    <path id="point" d="M-2.6-3.6C-6.1-12.7-3.2-25.4 0-36C.4-24.8 4.2-13.2 2.1-5.3"/>
+    <g id="seven" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <use href="#point"/>
+      <use href="#point" transform="rotate(51.43) scale(1 .91)"/>
+      <use href="#point" transform="rotate(102.86) scale(.91 1.08)"/>
+      <use href="#point" transform="rotate(154.29) scale(.95 .93)"/>
+      <use href="#point" transform="rotate(205.71)"/>
+      <use href="#point" transform="rotate(257.14) scale(1 1.08)"/>
+      <use href="#point" transform="rotate(308.57) scale(.92 .94)"/>
+      <circle r="2.1"/>
+    </g>
+    <filter id="warmth" x="-.5" y="-.5" width="2" height="2">
+      <feGaussianBlur stdDeviation="2.1"/>
+    </filter>
+  </defs>
+  <g mask="url(#beneath-ink)">
+    <g transform="translate(815 321) rotate(12) scale(1 .87)">
+      <use href="#seven" filter="url(#warmth)" stroke="#ffad36" stroke-width="3.6" opacity=".8"/>
+      <use href="#seven" stroke="#ffe39b" stroke-width="1.05"/>
+      <circle r="1" fill="#fff3cc"/>
+    </g>
+  </g>
+</svg>
