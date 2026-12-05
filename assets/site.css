@@ -325,7 +325,7 @@ img.guide-image { aspect-ratio: 1.8; }
 .author-photo { width: 100%; height: auto; aspect-ratio: 1.58; object-fit: cover; }
 .site-footer { border-top: 1px solid #485244; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding-block: 2.05rem; }
-.footer-inner nav { gap: 1.6rem; }
+.footer-inner nav { flex-wrap: wrap; gap: 1.6rem; }
 .footer-inner small { color: #bcc5b8; font-size: .83rem; }
 
 .room-hero { padding-block: clamp(3rem, 5.5vw, 6.5rem); }
